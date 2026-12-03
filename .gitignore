@@ -1,0 +1,4 @@
+# Personal documents: never publish
+*.docx
+*.doc
+*.pdf
